@@ -29,3 +29,6 @@ while bContinue == True :
         bContinue = False
     except : 
         print("Please enter a valid whole number.")
+
+# Call function
+print(multiplyTwoNumbers(iNumber1, iNumber2))
